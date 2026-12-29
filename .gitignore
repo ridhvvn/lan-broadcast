@@ -1,0 +1,8 @@
+/target
+/tools
+/dist
+/artifacts
+.env
+.env.*
+*.log
+*.pdb
