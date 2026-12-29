@@ -101,3 +101,7 @@ Each project retains its own license.
 - [FFmpeg 9.1 essentials](https://www.gyan.dev/ffmpeg/builds/) handles video and audio encoding.
 - [MediaMTX 1.23.0](https://github.com/bluenviron/mediamtx/releases/tag/v1.23.0) serves WebRTC viewers.
 - [Virtual Display Driver 26.12.3](https://github.com/VirtualDrivers/Virtual-Display-Driver/releases/tag/26.12.3) provides the extended desktop.
+
+## License
+
+LAN Broadcast is available under the [MIT License](LICENSE). Third-party tools and drivers retain their own licenses.
